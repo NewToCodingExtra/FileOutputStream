@@ -33,11 +33,5 @@ public abstract class Book {
         return price;
     }
     public abstract String getDescription();
-    @Override
-    public String toString() {
-        String fPrice = String.format("%.2f", price);
-        return "Title: "+title+"\nAuthor: "+author+"\nGenres: "+Arrays.toString(genres)+"\nPage Number: "+pageNum+"\nPrice: "+fPrice;
-    }
-
-
 }
+
