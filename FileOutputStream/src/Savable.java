@@ -1,0 +1,3 @@
+interface Savable {
+    void save();
+}
